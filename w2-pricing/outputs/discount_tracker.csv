@@ -1,0 +1,17 @@
+brand,source,sku_count,avg_discount_pct,max_discount_pct,median_discount_pct
+ADDA,ajio,1,32.0,32.0,32.0
+Adidas,flipkart,1,54.5,54.5,54.5
+Bersache,d2c,1,55.0,55.0,55.0
+Birkenstock,d2c,1,24.6,24.6,24.6
+Chupps,d2c,11,51.6,66.7,51.2
+Crocs,d2c,3,50.0,59.8,50.2
+Doctor Extra Soft,amazon,3,33.4,33.4,33.4
+Doctor Extra Soft,d2c,1,58.4,58.4,58.4
+HRX,myntra,1,69.0,69.0,69.0
+Kraasa,d2c,1,64.3,64.3,64.3
+Neemans,d2c,8,13.2,42.9,5.0
+Puma,flipkart,2,17.1,17.5,17.1
+Relaxo,d2c,3,26.7,35.0,30.0
+Skechers,d2c,2,17.5,20.0,17.5
+Solethreads,d2c,2,42.1,50.1,42.1
+Yoho,d2c,1,40.0,40.0,40.0
