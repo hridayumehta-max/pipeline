@@ -1,0 +1,44 @@
+brand,platform,sku_name,sku_url,rating_count,avg_stars,star_dist_json,monthly_review_velocity,velocity_method,source_channel,must_verify_live,captured_at
+Chupps,meesho,Storefront aggregate — seller Easy Spirit Enterprises PVT LTD (~69 products),https://www.meesho.com/chupps-mens-quilted-ergox-plus-slider-recycled-materials-10400-140-grey-black/p/71ilmj,2824,,,,"",briefed_live_verified,n,2026-07-17T10:10:00Z
+Chupps,meesho,Men Lightweight Sliders (Cupped Heel Non-Slip Vegan),https://www.meesho.com/chupps-men-lightweight-sliders-slippers-for-men-cupped-heel-non-slip-comfortable-vegan/p/2h8akr,5,,"{""excellent"":2,""very_good"":2,""average"":1,""poor"":0}",,"",websearch_snippet,y,2026-07-17T10:10:00Z
+Chupps,meesho,Classic AirSoft Slider Black,https://www.meesho.com/chupps-classic-airsoft-slider-recycled-materials-10700-305-black/p/70rgbi,,2.25,,,"",websearch_snippet,y,2026-07-17T10:10:00Z
+Chupps,flipkart,Men X MI Official Sliders Navy,https://www.flipkart.com/chupps-men-s-mi-official-velcro-slider-slides/p/itm34e644a61a52c,37,4.3,,,"",websearch_snippet,y,2026-07-17T10:10:00Z
+Chupps,flipkart,Men MI Sliders Grey Orange,https://www.flipkart.com/chupps-men-mi-sliders-grey-orange-slippers-soft-lightweight-flip-flops-slides/p/itmc45e5032ea66f,12,4.1,,,"",websearch_snippet,y,2026-07-17T10:10:00Z
+Chupps,flipkart,Men Magnum Orthopedic Sliders,https://www.flipkart.com/chupps-men-magnum-orthopedic-sliders-slides/p/itma5a72ff877dc1,,,,,"",websearch_snippet,y,2026-07-17T10:10:00Z
+Chupps,amazon,X MI Official Sliders Navy Blue Drift Orthopedic (B0BZN35MSW),https://www.amazon.in/CHUPPS-Official-Technology-Contoured-Cushioned/dp/B0BZN35MSW,,,,,"",websearch_snippet,y,2026-07-17T10:10:00Z
+Chupps,amazon,SLIDER RED 10075-300 (B0B46C9QMT),https://www.amazon.in/CHUPPS-10075-300-SLIDER-RED/dp/B0B46C9QMT,,,,,"",websearch_snippet,y,2026-07-17T10:10:00Z
+Chupps,amazon,Women/Girls Lightweight Sliders Gunpowder (B09TFDBJ6C),https://www.amazon.in/CHUPPS-Lightweight-Comfortable-Supportive-Resistant/dp/B09TFDBJ6C,,,,,"",websearch_snippet,y,2026-07-17T10:10:00Z
+Chupps,amazon,Cross Men's Casual Sliders Biodegradable (B0FT2S1DBB),https://www.amazon.in/CHUPPS-Flip-Flops-Biodegradable-Eco-Friendly-Lightweight/dp/B0FT2S1DBB,,,,,"",websearch_snippet,y,2026-07-17T10:10:00Z
+Chupps,amazon,Basic Slider Printed ULTRACHARGE (B0DCJB5SCB),https://www.amazon.in/CHUPPS-Basic-Slider-Printed-ULTRACHARGE/dp/B0DCJB5SCB,,,,,"",websearch_snippet,y,2026-07-17T10:10:00Z
+Chupps,myntra,Men Self Design Thong Flip-Flops (31135653),https://www.myntra.com/flip-flops/chupps/chupps-men-self-design-thong-flip-flops/31135653/buy,,,,,"",websearch_snippet,y,2026-07-17T10:10:00Z
+Chupps,myntra,Men Monocrome Gold Fusion Flip Flops (22882068),https://www.myntra.com/flip-flops/chupps/chupps-men-monocrome-gold-fusion-flip-flops/22882068/buy,,,,,"",websearch_snippet,y,2026-07-17T10:10:00Z
+Chupps,myntra,Women Beige Ortho Comfort Solis Doctor Ultra Soft (33505790),https://www.myntra.com/flip-flops/chupps/chupps-womens-beige-solis-doctor-ultra-soft-ortho-slipper-flipflop-/33505790/buy,,,,,"",websearch_snippet,y,2026-07-17T10:10:00Z
+Chupps,d2c,chupps.com own-site product reviews (aggregate; curated widget),https://chupps.com/,,,,,"",websearch_snippet,y,2026-07-17T10:10:00Z
+Neemans,amazon,Cushers Clogs Men (B0FD7K1NBZ),https://www.amazon.in/Neemans-Cushers-Lightweight-Fast-Drying-Cushioned/dp/B0FD7K1NBZ,366,3.5,,,"",websearch_snippet,y,2026-07-17T10:10:00Z
+Neemans,d2c,neemans.com reviews page (Judge.me widget),https://judge.me/reviews/stores/neemans,,,,,"",websearch_snippet,y,2026-07-17T10:10:00Z
+Crocs,amazon,Baya Clog Unisex 10126a,https://www.amazon.in/Crocs-Mens-Baya-Clog/dp/B0FC2TTV2W,22377,4.2,,,"",websearch_snippet,y,2026-07-17T10:10:00Z
+Crocs,amazon,Baya Clog Army Green M9W11 variant,https://www.amazon.in/stores/Crocs/page/E4EF042C-F7A0-4227-8134-C2D16EBB7CBF,130,4.5,,,"",websearch_snippet,y,2026-07-17T10:10:00Z
+Skechers,amazon,Men Creston Ultra Havana Clogs,https://www.amazon.in/stores/SkechersIndia/page/11D0E606-7664-46BC-907E-135F3E818A86,655,3.9,,,"",websearch_snippet,y,2026-07-17T10:10:00Z
+Yoho,amazon,Eclipse Clogs Men (B0D3HN3G4T) — quality-mention split 113 pos / 112 neg,https://www.amazon.in/YOHO-Lightweight-Waterproof-Comfortable-Cushioned/dp/B0D3HN3G4T,225,,"{""quality_positive"":113,""quality_negative"":112}",,"",websearch_snippet,y,2026-07-17T10:10:00Z
+Yoho,amazon,Glide Clog Sandals Men (B0DCVZKZGR) — quality-mention split 38 pos / 15 neg,https://www.amazon.in/YOHO-Cushioned-Footwear-Lightweight-Waterproof/dp/B0DCVZKZGR,53,,"{""quality_positive"":38,""quality_negative"":15}",,"",websearch_snippet,y,2026-07-17T10:10:00Z
+Solethreads,myntra,Men Black & Grey Solid Sliders (11343692),https://www.myntra.com/flip-flops/solethreads/solethreads-men-black--grey-solid-sliders/11343692/buy,392,,,,"",websearch_snippet,y,2026-07-17T10:10:00Z
+Solethreads,myntra,Men Olive Green Printed Sliders (17116472),https://www.myntra.com/flip-flops/solethreads/solethreads-men-olive-green-printed-sliders-flip-flops/17116472/buy,119,,,,"",websearch_snippet,y,2026-07-17T10:10:00Z
+Solethreads,myntra,Women flip-flop (unnamed variant),https://www.myntra.com/solethreads,196,4.0,,,"",websearch_snippet,y,2026-07-17T10:10:00Z
+Solethreads,amazon,MACARON Mens Slides,https://www.amazon.in/stores/Solethreads/page/BB1DD977-213E-4F63-8328-1D7B5C03FFF9,5,2.8,,,"",websearch_snippet,y,2026-07-17T10:10:00Z
+Solethreads,amazon,PUFFER Men Sliders,https://www.amazon.in/stores/Solethreads/page/BB1DD977-213E-4F63-8328-1D7B5C03FFF9,62,3.2,,,"",websearch_snippet,y,2026-07-17T10:10:00Z
+Solethreads,amazon,SHAKER Men Sliders,https://www.amazon.in/stores/Solethreads/page/BB1DD977-213E-4F63-8328-1D7B5C03FFF9,24,3.8,,,"",websearch_snippet,y,2026-07-17T10:10:00Z
+Solethreads,amazon,Floret Women Flip Flop,https://www.amazon.in/stores/Solethreads/page/8B3BADF3-AC2E-496E-A201-71521DE55A7C,193,4.0,,,"",websearch_snippet,y,2026-07-17T10:10:00Z
+Solethreads,amazon,Gleam Women Flip Flop,https://www.amazon.in/stores/Solethreads/page/8B3BADF3-AC2E-496E-A201-71521DE55A7C,41,3.4,,,"",websearch_snippet,y,2026-07-17T10:10:00Z
+Doctor Extra Soft,amazon,Care Diabetic Orthopedic Women Flip-Flops (B0831FXHC7 family top variant),https://www.amazon.in/DOCTOR-EXTRA-SOFT-Doctor-Slippers/dp/B0831FXHC7,59500,4.0,,400,amazon_bought_past_month_badge,websearch_snippet,y,2026-07-17T10:10:00Z
+Doctor Extra Soft,amazon,variant 2 (27.1K ratings),https://www.amazon.in/Womens-Flip-Flops-Slippers-DOCTOR-EXTRA-SOFT/s?rh=n%3A1983638031%2Cp_89%3ADOCTOR%2BEXTRA%2BSOFT,27100,4.0,,500,amazon_bought_past_month_badge,websearch_snippet,y,2026-07-17T10:10:00Z
+Doctor Extra Soft,amazon,variant 3 (5.9K ratings),https://www.amazon.in/doctor-extra-soft-slippers-for-women/s?k=doctor+extra+soft+slippers+for+women,5900,4.2,,100,amazon_bought_past_month_badge,websearch_snippet,y,2026-07-17T10:10:00Z
+HRX,myntra,Men Rubber Clogs (aggregate across colorways),https://www.myntra.com/flip-flops/hrxbyhrithikroshan/hrx-by-hrithik-roshan-men-navy-blue--red-rubber-clogs/25402408/buy,2003,3.9,"{""5"":1073,""4"":360,""3"":161,""2"":83,""1"":326}",,"",websearch_snippet,y,2026-07-17T10:10:00Z
+Roadster,myntra,Lifestyle Co Men Clogs (30640814 etc.),https://www.myntra.com/flip-flops/roadster/the-roadster-lifestyle-co-men-light-weighted-clogs/30640814/buy,5,2.4,,,"",websearch_snippet,y,2026-07-17T10:10:00Z
+Kraasa,flipkart,Men White Clogs,https://www.flipkart.com/kraasa-men-white-clogs/p/itm227f925ae4fad,60,3.96,,,"",websearch_snippet,y,2026-07-17T10:10:00Z
+Kraasa,flipkart,Lightweight Breathable Clogs Men,https://www.flipkart.com/kraasa-lightweight-breathable-clogs-men/p/itmf913de401776e,170,3.8,,,"",websearch_snippet,y,2026-07-17T10:10:00Z
+Bersache,flipkart,Boys Slip-on Clogs,https://www.flipkart.com/bersache-boys-slip-on-clogs/p/itmfe8vdmdzfywpt,1089,3.4,,,"",websearch_snippet,y,2026-07-17T10:10:00Z
+Bersache,flipkart,Men Clogs,https://www.flipkart.com/bersache-men-clogs/p/itm8af2c54debfac,2,3.85,,,"",websearch_snippet,y,2026-07-17T10:10:00Z
+Bersache,web,Men Clogs Grey Orange (pricehistory aggregate 460 ratings 8/10),https://pricehistory.app/p/bersache-men-clogs-grey-orange-8-vpkPDDIm,460,4.0,,,"",websearch_snippet,y,2026-07-17T10:10:00Z
+Bersache,web,Comfortable Stylish Clogs Men (pricehistory aggregate 668 ratings 7.4/10),https://pricehistory.app/p/bersache-comfortable-stylish-fashionable-clogs-men-YjPpPzIm,668,3.7,,,"",websearch_snippet,y,2026-07-17T10:10:00Z
+Sparx,flipkart,Men Slides (Rs 599 listing),https://www.flipkart.com/sparx-slides/p/itmb1c343fc6b3d9,,4.1,,,"",websearch_snippet,y,2026-07-17T10:10:00Z
+ADDA,flipkart,Men Slides,https://www.flipkart.com/adda-men-slides/product-reviews/itm4d619d5e6804b,,,,,"",websearch_snippet,y,2026-07-17T10:10:00Z
